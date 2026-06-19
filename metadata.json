@@ -1,0 +1,6 @@
+{
+  "name": "GemiLeith OS",
+  "description": "GemiLeith OS Android Launcher Core Execution System",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
